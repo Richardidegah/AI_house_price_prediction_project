@@ -1,0 +1,109 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    /* Using your own house.jpg image */
+    background-image: url('house.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;   /* keeps image in place when scrolling */
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 380px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.92);   /* slightly less transparent so text is readable */
+    border-radius: 14px;
+    padding: 24px 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 28px rgba(0,0,0,0.22);
+    backdrop-filter: blur(5px);              /* nice blur effect over background */
+}
+
+label {
+    font-weight: 600;
+    display: block;
+    margin: 14px 0 6px;
+    color: #222;
+}
+
+input[type="number"],
+select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.btn-group {
+    display: flex;
+    gap: 8px;
+    margin-top: 6px;
+}
+
+.btn-group button {
+    flex: 1;
+    padding: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background: #f8f9fa;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.15s;
+}
+
+.btn-group button:hover {
+    background: #e9ecef;
+}
+
+.btn-group button.active {
+    background: #27ae60;
+    color: white;
+    border-color: #27ae60;
+}
+
+.estimate-btn {
+    width: 100%;
+    margin-top: 24px;
+    padding: 14px;
+    font-size: 1.05rem;
+    font-weight: bold;
+    color: white;
+    background: #27ae60;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.estimate-btn:hover {
+    background: #219653;
+}
+
+.result {
+    margin-top: 18px;
+    padding: 14px;
+    background: rgba(255, 250, 205, 0.9);
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.15rem;
+    min-height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
